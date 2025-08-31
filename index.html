@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Website</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="bg-gray-900 text-white font-sans">
+
+  <!-- Navbar -->
+  <nav class="fixed w-full bg-gray-800/80 backdrop-blur shadow-lg z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-extrabold tracking-wide text-blue-400">MyPortfolio</h1>
+      <ul class="hidden md:flex space-x-6 font-medium">
+        <li><a href="#home" class="hover:text-blue-400 transition">Home</a></li>
+        <li><a href="#about" class="hover:text-blue-400 transition">About</a></li>
+        <li><a href="#projects" class="hover:text-blue-400 transition">Projects</a></li>
+        <li><a href="#store" class="hover:text-blue-400 transition">Store</a></li>
+        <li><a href="#contact" class="hover:text-blue-400 transition">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="h-screen flex flex-col justify-center items-center bg-gradient-to-br from-gray-900 via-gray-800 to-black text-center px-6 relative overflow-hidden">
+    <h2 class="text-4xl md:text-6xl font-extrabold mb-6 drop-shadow-lg" data-aos="fade-down">Selamat Datang di Portfolio Saya</h2>
+    <marquee class="text-blue-400 text-lg mb-6 font-semibold tracking-wide">💻 Web Developer | 🚀 Bot Creator | 🎨 UI/UX Enthusiast</marquee>
+    <p class="text-lg md:text-2xl text-gray-300 max-w-2xl mb-8 leading-relaxed" data-aos="fade-up">Saya seorang web developer yang berfokus pada pembuatan website modern, responsif, dan profesional untuk berbagai kebutuhan digital.</p>
+    <a href="#about" class="bg-blue-500 hover:bg-blue-600 px-8 py-3 rounded-full font-semibold shadow-lg transition transform hover:scale-105">Tentang Saya</a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-24 px-6 bg-gray-800">
+    <div class="max-w-5xl mx-auto text-center" data-aos="fade-up">
+      <h2 class="text-4xl font-extrabold mb-8 text-blue-400">Tentang Saya</h2>
+      <p class="text-gray-300 leading-relaxed text-lg">Saya adalah seorang developer yang berpengalaman dalam membangun website interaktif, efisien, dan modern. Fokus utama saya adalah menciptakan solusi digital yang <span class="font-semibold text-blue-400">berfungsi optimal</span> sekaligus menghadirkan <span class="font-semibold text-blue-400">desain menarik</span>. Setiap proyek dikerjakan dengan penuh dedikasi, detail, dan sentuhan profesional. Selain website, saya juga mengembangkan bot otomatisasi, aplikasi sederhana, hingga sistem web yang lebih kompleks. Dengan prinsip "simple but powerful", saya ingin membantu bisnis dan individu untuk berkembang di era digital.</p>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-24 px-6 bg-gray-900">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-4xl font-extrabold mb-12 text-center text-blue-400">Projects</h2>
+      <div class="grid md:grid-cols-2 gap-10">
+        <a href="https://rename-script.vercel.app/" target="_blank" class="bg-gray-800 rounded-2xl shadow-lg p-8 block hover:shadow-blue-500/30 transition transform hover:-translate-y-2" data-aos="fade-up">
+          <h3 class="text-2xl font-bold mb-3">Rename Script</h3>
+          <p class="text-gray-400 text-lg">Script serbaguna untuk mengganti nama file atau dokumen secara otomatis. Cocok untuk <span class="font-semibold text-blue-400">bot WhatsApp</span> maupun bot lainnya. Ringan, rapi, dan mudah diintegrasikan.</p>
+        </a>
+
+        <a href="https://galeri-cyan.vercel.app/" target="_blank" class="bg-gray-800 rounded-2xl shadow-lg p-8 block hover:shadow-blue-500/30 transition transform hover:-translate-y-2" data-aos="fade-up">
+          <h3 class="text-2xl font-bold mb-3">Galeri Cyan</h3>
+          <p class="text-gray-400 text-lg">Website galeri foto dengan desain elegan, ringan, dan responsif. Dibuat untuk menampilkan koleksi gambar dengan pengalaman pengguna yang modern dan interaktif.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Store Section -->
+  <section id="store" class="py-24 px-6 bg-gray-800">
+    <div class="max-w-6xl mx-auto text-center">
+      <h2 class="text-4xl font-extrabold mb-12 text-blue-400">Store</h2>
+      <div class="grid md:grid-cols-3 gap-10">
+        <div class="bg-gray-900 p-8 rounded-2xl shadow-lg hover:shadow-blue-500/30 transition transform hover:-translate-y-2">
+          <h3 class="text-2xl font-semibold mb-4">Paket Basic</h3>
+          <p class="mb-4 text-gray-400">Landing page sederhana dengan desain elegan, cocok untuk personal branding atau usaha kecil.</p>
+          <p class="text-2xl font-bold mb-6 text-blue-400">Rp 50.000</p>
+          <a href="https://wa.me/62881024760949?text=Saya%20ingin%20pesan%20Paket%20Basic" target="_blank" class="bg-blue-500 hover:bg-blue-600 px-6 py-2 rounded-full shadow-lg transition">Order via WhatsApp</a>
+        </div>
+        <div class="bg-gray-900 p-8 rounded-2xl shadow-lg hover:shadow-blue-500/30 transition transform hover:-translate-y-2">
+          <h3 class="text-2xl font-semibold mb-4">Paket Pro</h3>
+          <p class="mb-4 text-gray-400">Website company profile profesional dengan fitur standar, cocok untuk bisnis berkembang.</p>
+          <p class="text-2xl font-bold mb-6 text-blue-400">Rp 100.000</p>
+          <a href="https://wa.me/62881024760949?text=Saya%20ingin%20pesan%20Paket%20Pro" target="_blank" class="bg-blue-500 hover:bg-blue-600 px-6 py-2 rounded-full shadow-lg transition">Order via WhatsApp</a>
+        </div>
+        <div class="bg-gray-900 p-8 rounded-2xl shadow-lg hover:shadow-blue-500/30 transition transform hover:-translate-y-2">
+          <h3 class="text-2xl font-semibold mb-4">Paket Premium</h3>
+          <p class="mb-4 text-gray-400">Website custom dengan fitur lengkap dan fleksibel. Anda bisa request jenis website apa saja sesuai kebutuhan.</p>
+          <p class="text-2xl font-bold mb-6 text-blue-400">Rp 250.000</p>
+          <a href="https://wa.me/62881024760949?text=Saya%20ingin%20pesan%20Paket%20Premium" target="_blank" class="bg-blue-500 hover:bg-blue-600 px-6 py-2 rounded-full shadow-lg transition">Order via WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-24 px-6 bg-gray-900">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-4xl font-extrabold mb-10 text-blue-400">Contact Me</h2>
+      <form id="contactForm" class="space-y-4 max-w-xl mx-auto" data-aos="fade-up">
+        <input type="text" id="name" placeholder="Your Name" class="w-full px-4 py-3 rounded-lg text-black focus:ring-2 focus:ring-blue-500 outline-none">
+        <input type="email" id="email" placeholder="Your Email" class="w-full px-4 py-3 rounded-lg text-black focus:ring-2 focus:ring-blue-500 outline-none">
+        <textarea id="message" placeholder="Your Message" rows="4" class="w-full px-4 py-3 rounded-lg text-black focus:ring-2 focus:ring-blue-500 outline-none"></textarea>
+        <button type="submit" class="bg-blue-500 hover:bg-blue-600 px-8 py-3 rounded-full font-semibold shadow-lg transition transform hover:scale-105">Kirim via WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 py-6 text-center text-gray-400">
+    <p>© 2025 MyPortfolio. Dibuat dengan ❤ oleh yudha.</p>
+  </footer>
+
+  <script>
+    // Contact Form to WhatsApp
+    const form = document.getElementById("contactForm");
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const message = document.getElementById("message").value.trim();
+
+      if(name && email && message){
+        let whatsappMessage = `Halo, saya ${name}.%0AEmail: ${email}%0APesan: ${message}`;
+        let phoneNumber = "62881024760949";
+        window.open(`https://wa.me/${phoneNumber}?text=${whatsappMessage}`, "_blank");
+      } else {
+        alert("❌ Mohon isi semua data dengan benar!");
+      }
+    });
+  </script>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 800,
+      once: true,
+    });
+  </script>
+</body>
+</html>
